@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Throne
+Comment=Throne Client
+Exec=sudo /opt/Throne/Throne
+Terminal=false
+Type=Application
+Icon=/opt/Throne/Throne.png
+Categories=Utility
+Keywords=throne
+StartupWMClass=Throne
+Actions=NewWindow
